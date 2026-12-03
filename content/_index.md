@@ -89,6 +89,7 @@ I am a Tsung-Dao Lee Postdoctoral Fellow at the Tsung-Dao Lee Institute, Shangha
 
 - [GWTC-5 update](https://arxiv.org/abs/2605.27225) | [GWTC-5 population](https://arxiv.org/abs/2605.27226)
 - [BLOeM](https://arxiv.org/abs/2407.14593)
+- [Gaia DR4: Dormant black holes](https://arxiv.org/abs/2612.04279)
 
 </section>
 
