@@ -17,6 +17,7 @@ readingList: true
 - [Stellar parameters for ~65,000 OB Stars in the Galactic Disk from SDSS-V](https://arxiv.org/abs/2611.35632): Hans-Walter Rix, Eleonora Zari, Johanna Müller-Horn, Jaime Villaseñor, Marina Kounkel
 - [Gaia Data Release 4: Dormant black holes discovered in binaries](https://arxiv.org/abs/2612.04279): Gaia Collaboration, T. Mazeh, P. Panuzzo, B. Holl, K. El-Badry
 - [High Resolution Study of Presupernova Compactness](https://arxiv.org/abs/1710.03243v2): Tuguldur Sukhbold, Stan Woosley, Alexander Heger
+- [The presupernova core mass-radius relation of massive stars: understanding its formation and evolution](https://arxiv.org/abs/1911.08988): Alessandro Chieffi, Marco Limongi
 
 ---
 
