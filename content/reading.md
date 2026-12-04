@@ -16,6 +16,7 @@ readingList: true
 - [Common Envelope Formation of Apparently Single WN Stars at Low Metallicity](https://arxiv.org/abs/2611.35149): Natalia Ivanova, Henry Mackay, Tomer Shenar
 - [Stellar parameters for ~65,000 OB Stars in the Galactic Disk from SDSS-V](https://arxiv.org/abs/2611.35632): Hans-Walter Rix, Eleonora Zari, Johanna Müller-Horn, Jaime Villaseñor, Marina Kounkel
 - [Gaia Data Release 4: Dormant black holes discovered in binaries](https://arxiv.org/abs/2612.04279): Gaia Collaboration, T. Mazeh, P. Panuzzo, B. Holl, K. El-Badry
+- [High Resolution Study of Presupernova Compactness](https://arxiv.org/abs/1710.03243v2): Tuguldur Sukhbold, Stan Woosley, Alexander Heger
 
 ---
 
