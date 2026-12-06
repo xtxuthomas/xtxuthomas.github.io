@@ -116,3 +116,11 @@ a:focus-visible { outline: 2px solid var(--darkcolor); outline-offset: 4px; }
     font-size: 1.15rem;
 }
 .post-content .illustration-note { font-size: 0.95rem; }
+.post-content a.model-download-button {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid var(--primary);
+    border-radius: var(--radius);
+    box-shadow: none;
+}
+.post-content a.model-download-button:hover { background: var(--tertiary); }

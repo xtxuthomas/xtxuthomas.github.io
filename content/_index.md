@@ -97,6 +97,8 @@ I am a Tsung-Dao Lee Postdoctoral Fellow at the Tsung-Dao Lee Institute, Shangha
 
 ## Codes and Research Data {#heading-codes-and-data}
 
+<p><a class="model-download-button" href="model-data/">Download model data</a></p>
+
 ### My work
 
 - [Monte Carlo tool for modelling double neutron star merger offsets](https://zenodo.org/records/22765322)<br>
