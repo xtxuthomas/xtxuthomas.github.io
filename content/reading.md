@@ -10,6 +10,30 @@ readingList: true
 
 ---
 
+## the week of 2026/12/07
+
+- Gaia DR4: [The environment and nature of MWC 656 in Gaia DR4](https://arxiv.org/abs/2612.15447): P. Gandhi, C. S. Stalin, S. Muneer, D. Stern, C. Knigge
+- [Constraining the Transition from Neutron Star to Black Hole Formation](https://arxiv.org/abs/2612.14157): Andrea Ceja, Anarya Ray, Vicky Kalogera
+- [Do black holes form inside successful explosions? Late-time mid-infrared observations disfavor fallback in nearby Type II supernovae](https://arxiv.org/abs/2612.13847): Ana Lam, Kishalay De, Viraj R. Karambelkar, Kaustav K. Das, Jared A. Goldberg
+- [AT 2026lck: A New Galactic Recurrent Nova](https://arxiv.org/abs/2612.13832): Danielle Frostig, Viraj R. Karambelkar, Kishalay De, Tanishk Mohan, Laura Chomiuk
+- Gaia DR4: [Discovery of nine OB + BH binaries in Gaia DR4](https://arxiv.org/abs/2612.13669): S. Janssens, H. Sana, J. Vrancken, K. Deshmukh, D. Takács
+- [The efficiency of energy release in super-Eddington accretion flows](https://arxiv.org/abs/2612.12942): Xiao-Hong Yang, Zhe-hong You, De-Fu Bu
+- [The Role of Accretion Feedback in Common Envelope Evolution](https://arxiv.org/abs/2612.12867): Ze-Lin Wei, Yong Shao, Yu-Dong Nie, Xiang-Dong Li
+- Gaia DR4: [Do black holes in binaries and in isolation differ in mass? Probing core collapse with Gaia DR4 and microlensing](https://arxiv.org/abs/2612.11908): Aleksandra Olejak, Łukasz Wyrzykowski, Alicja Pucek
+- Gaia DR4: [At core collapse, most Gaia black hole companions were largely convective pre-main-sequence stars](https://arxiv.org/abs/2612.11893): Serat M. Saad, K. Z. Stanek
+- [Black-hole spin-down via the Blandford-Znajek mechanism in binary neutron star merger](https://arxiv.org/abs/2612.11885): Kenta Kiuchi, Joaquin Pelle, Alexis Reboul-Salze, Yuichiro Sekiguchi, Masaru Shibata
+- Gaia DR4: [Gaia BH15: an ancient, massive, proto-Milky Way black hole](https://arxiv.org/abs/2612.11680): Tom Wagg, Danny Horta, Adrian M. Price-Whelan, Andrew R. Casey, Alexander Ji
+- [A fast X-ray transient consistent with the cocoon emission from a neutron star merger](https://arxiv.org/abs/2612.11510): Cui-Yuan Dai, Yu-Han Yang, Xiang-Yu Wang, Eleonora Troja, Yi-Yun Huang
+- Gaia DR4: [Recovering the missing γ Doradus stars in Gaia Data Release 4](https://arxiv.org/abs/2612.11414): P. Huijse, M. Kliapets, J. De Ridder, D. J. Fritzewski, N. Chornay
+- Gaia DR4: [From stellar winds to pair instability: the metallicity-dependent maximum black-hole mass from Gaia DR4 and DR5](https://arxiv.org/abs/2612.10168): Sara Gholamhoseinian, Digvijay Wadekar
+- Gaia DR4: [A Gaia DR4 catalogue of candidate OB + black hole binaries](https://arxiv.org/abs/2612.10109): S. Janssens, H. Sana, J. Vrancken, K. Deshmukh, B. Ludwig
+- Gaia DR4: [Seen and Heard: The intrinsic populations of Gaia and LIGO-Virgo-KAGRA black holes](https://arxiv.org/abs/2612.09223): Aditya Vijaykumar, Katelyn Breivik, Amanda M. Farah, Maya Fishbach, Tom Wagg
+- [Enhanced N/O Ratios in Little Red Dots are from Supermassive Stars](https://arxiv.org/abs/2612.08195): Devesh Nandal, Daniel J. Whalen, Muhammad A. Latif, Alberto Torralba, Franz E. Bauer
+- Gaia DR4: [Astrometric binary orbits of blue straggler stars from Gaia Data Release 4](https://arxiv.org/abs/2612.07958): Haotian Wang, Kunal Deshmukh, Dario J. Fritzewski, Jasmine Vrancken, Hugues Sana
+- [Microphysical Constraints on Sub-solar Mass Neutron Star Formation in Collapsar Disks](https://arxiv.org/abs/2612.07422): Patrick Chi-Kit Cheong, Stephan Rosswog
+
+---
+
 ## the week of 2026/11/30
 
 - [Weakened Inspirals — II: High Mass Ratio Common Envelope Interactions in AGB Stars](https://arxiv.org/abs/2611.37022): J. Nibbs, Orsola De Marco, Lionel Siess, Miguel Gonzalez-Bolivar, Ryosuke Hirai
