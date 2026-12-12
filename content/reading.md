@@ -31,6 +31,7 @@ readingList: true
 - [Enhanced N/O Ratios in Little Red Dots are from Supermassive Stars](https://arxiv.org/abs/2612.08195): Devesh Nandal, Daniel J. Whalen, Muhammad A. Latif, Alberto Torralba, Franz E. Bauer
 - Gaia DR4: [Astrometric binary orbits of blue straggler stars from Gaia Data Release 4](https://arxiv.org/abs/2612.07958): Haotian Wang, Kunal Deshmukh, Dario J. Fritzewski, Jasmine Vrancken, Hugues Sana
 - [Microphysical Constraints on Sub-solar Mass Neutron Star Formation in Collapsar Disks](https://arxiv.org/abs/2612.07422): Patrick Chi-Kit Cheong, Stephan Rosswog
+- Gaia DR4: [Triage of the Gaia DR4 astrometric orbits. I. A living catalog and the first neutron-star harvest](https://arxiv.org/abs/2612.15890): S. Shahaf, N. Hallakoun, A. Binnenfeld, J. Müller-Horn, H.-W. Rix
 
 ---
 
