@@ -12,6 +12,12 @@ readingList: true
 
 ---
 
+## the week of 2026/12/28
+
+- Gaia DR4: [Formation of the Gaia DR4 dormant black hole binaries: common-envelope efficiency, red-supergiant progenitors, and natal kicks](https://arxiv.org/abs/2612.44274): Tomoya Kinugawa
+
+---
+
 ## the week of 2026/12/21
 
 - [A Luminous Common-Envelope Progenitor Candidate for the Type Ia-CSM SN 2026sqf](https://arxiv.org/abs/2612.35463): Aswin Suresh, Charles D. Kilpatrick, Wynn V. Jacobson-Galán, Hila Glanz, Alexa C. Gordon
